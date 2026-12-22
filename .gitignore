@@ -1,0 +1,34 @@
+# Środowisko wirtualne Pythona
+.venv/
+venv/
+env/
+
+# Pliki tymczasowe i cache Pythona
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Wygenerowane zrzuty symulatora i raporty (kod je sam odtworzy)
+*.bin
+*.csv
+
+# Ustawienia edytora i śmieci systemowe (Windows / macOS)
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Potencjalne pliki kompilacji
+Debug/
+Release/
+build/
+*.o
+*.d
+*.elf
+*.hex
+*.map
+*.list
+*.su
+*.cyclo

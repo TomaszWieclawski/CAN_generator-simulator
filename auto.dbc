@@ -1,0 +1,16 @@
+VERSION ""
+
+NS_ :
+
+BS_:
+
+BU_: SILNIK HAMULCE
+
+BO_ 100 Hamulce: 8 HAMULCE
+ SG_ Hamulec_wcisniety : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Cisnienie_hamulca : 8|8@1+ (1,0) [0|200] "bar" Vector__XXX
+
+BO_ 256 Silnik: 8 SILNIK
+ SG_ Obroty : 0|16@1+ (0.25,0) [0|8000] "rpm" Vector__XXX
+ SG_ Predkosc : 16|8@1+ (1,0) [0|250] "km/h" Vector__XXX
+ SG_ Gaz : 24|8@1+ (1,0) [0|100] "%" Vector__XXX
